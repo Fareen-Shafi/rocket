@@ -1,0 +1,68 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(to top, #00111a, #003366);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.scene {
+  position: relative;
+  width: 100%;
+  height: 80%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.rocket {
+  font-size: 5rem;
+  position: absolute;
+  bottom: 0;
+  transition: transform 3s linear;
+}
+
+.controls {
+  position: absolute;
+  bottom: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.launchbutton {
+   margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #ec4141;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;  
+}
+
+.resetbutton {
+   margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #0a6b2a;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;  
+}
+
+button:hover {
+  background: #666;
+}

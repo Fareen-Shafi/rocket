@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rocket Launch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scene">
+    <div class="rocket" id="rocket">
+      🚀
+    </div>
+  </div>
+
+  <div class="controls">
+    <!-- Custom styled buttons -->
+    <button class="launchbutton" onclick="launchRocket()">Launch</button>
+    <button class="resetbutton" onclick="resetRocket()">Reset</button>
+
+    <!-- Default styled buttons -->
+    <button onclick="setSpeed('slow')">Slow</button>
+    <button onclick="setSpeed('normal')">Normal</button>
+    <button onclick="setSpeed('fast')">Fast</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
